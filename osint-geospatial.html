@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OSINT &amp; Geospatial · Michael Cruickshank</title>
+<meta name="description" content="Tools, maps, investigations and talks by Michael Cruickshank on remote sensing and open-source intelligence.">
+<meta property="og:title" content="OSINT &amp; Geospatial · Michael Cruickshank">
+<meta property="og:description" content="Tools, maps, investigations and talks by Michael Cruickshank on remote sensing and open-source intelligence.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<nav class="site-nav meta" aria-label="Site">
+  <a class="home" href="index.html">Michael Cruickshank</a>
+  <ul>
+    <li><a href="bio.html">Bio</a></li>
+    <li><a href="osint-geospatial.html" aria-current="page">OSINT &amp; Geospatial</a></li>
+    <li><a href="fiction.html">Fiction</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<main class="page">
+  <header class="page-head">
+    <p class="meta">Selected work</p>
+    <h1>OSINT &amp; Geospatial Analysis</h1>
+    <p class="lede">Tools, maps and writing that use satellite data and public information to look at conflict, crisis and a changing climate.</p>
+  </header>
+
+  <figure class="signal">
+    <canvas id="bridge" role="img" aria-label="A wireframe drawing of the arch section of the Crimean Bridge. As the page scrolls it dissolves into smoke and reforms as a radar image of the same stretch of the bridge."></canvas>
+    <figcaption class="meta">Crimean Bridge, Kerch Strait · Sentinel-1 IW VV, 14 Dec 2026 · model alignment © OpenStreetMap contributors</figcaption>
+  </figure>
+
+  <section class="cols" id="geospatial">
+    <header>
+      <h2>Geospatial Analysis</h2>
+      <p>From optical imagery to SAR, hyperspectral and even thermal data, I have years of experience in traditional and ML analysis techniques.</p>
+    </header>
+    <div>
+      <figure class="shot">
+        <a href="assets/anthropocene-analytics-mombasa.jpg"><img src="assets/anthropocene-analytics-mombasa.jpg" width="2000" height="990" alt="Screenshot of the Anthropocene Analytics model: a map of Mombasa with power, water, fuel and road networks, an area that has lost power highlighted in orange, and panels of impact figures" loading="lazy"></a>
+        <figcaption>A critical infrastructure failure in Mombasa, Kenya, modelled with Anthropocene Analytics.</figcaption>
+      </figure>
+      <ul class="work">
+          <li><a href="files/Anthropocene-Analytics.pdf"><b>Anthropocene Analytics</b><i aria-hidden="true">↗</i><span>Model · Unpublished due to risk of misuse. Prototype digital twin for modelling cascading failures of critical infrastructure in disasters.</span></a></li>
+          <li><a href="https://felt.com/map/Map-of-Fires-in-Sudan-Sudan-Witness-khryT-Hdth-lHryq-fy-lswdn-shhd-lswdn-qJapVNDKS9BWUh0tJqYFWHD?loc=14.443,30.03,6.45z"><b>Sudan Fire Map</b><i aria-hidden="true">↗</i><span>Map · Centre for Information Resilience. Detects arson attacks on civilians in Sudan automatically, from NASA FIRMS and Sentinel-2 data</span></a></li>
+          <li><a href="https://github.com/MJCruickshank/SARfish"><b>SARfish</b><i aria-hidden="true">↗</i><span>Model · GitHub. Dark vessel detection: finds ships sailing with AIS switched off, using Sentinel-1</span></a></li>
+          <li><a href="https://github.com/skep/SARveillance"><b>SARveillance</b><i aria-hidden="true">↗</i><span>Tool · GitHub. Sentinel-1 radar time series, built to track Russia&rsquo;s military build-up before the invasion of Ukraine</span></a></li>
+          <li><a href="https://mapscaping.com/podcast/the-role-of-geospatial-in-open-source-intelligence/"><b>The Role of Geospatial in Open Source Intelligence</b><i aria-hidden="true">↗</i><span>Podcast interview · Mapscaping. Where geospatial work fits in open-source investigation</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="cols" id="osint">
+    <header>
+      <h2>Open Source Intelligence</h2>
+      <p>I use a wide range of disparate data sources to conduct investigations for news publications, NGOs and corporate clients.</p>
+    </header>
+    <div>
+      <figure class="shot">
+        <a href="assets/cheyenne-globe.jpg"><img src="assets/cheyenne-globe.jpg" width="1600" height="940" alt="Screenshot of the Cheyenne app: a globe centred on Africa with a satellite ground track, event markers across Europe and the Middle East, and a panel listing satellite constellations" loading="lazy"></a>
+        <figcaption>The Cheyenne OSINT app&rsquo;s globe view showing a variety of data overlays.</figcaption>
+      </figure>
+      <ul class="work">
+          <li><a href="https://github.com/MJCruickshank/cheyenne"><b>Cheyenne</b><i aria-hidden="true">↗</i><span>Tool · GitHub. OSINT tracking and investigation app bringing together satellite imagery, social media reports, natural hazards, live weather, and maritime monitoring.</span></a></li>
+          <li><a href="https://github.com/MJCruickshank/TGeocoder"><b>TGeocoder</b><i aria-hidden="true">↗</i><span>Tool · GitHub. Collects Telegram channel posts and geocodes them with language models and mapping tools</span></a></li>
+          <li><a href="https://medium.com/the-walkley-magazine/reestablishing-reality-a2791885f228"><b>Reestablishing Reality</b><i aria-hidden="true">↗</i><span>Article · The Walkley Magazine. Open-source intelligence as a fast-growing field in a post-truth era</span></a></li>
+          <li><a href="https://media.ccc.de/v/Camp2019-10350-mapping_doomsday"><b>Mapping Doomsday</b><i aria-hidden="true">↗</i><span>Talk · Chaos Communication Camp 2019. Using OSINT to map and anticipate instability tied to the climate crisis</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+
+</main>
+<footer class="site-foot meta">
+  <ul>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="https://x.com/MJ_Cruickshank">X</a></li>
+    <li><a href="https://bsky.app/profile/cruickshank.bsky.social">Bluesky</a></li>
+    <li><a href="https://github.com/MJCruickshank">GitHub</a></li>
+  </ul>
+  <p>© Michael Cruickshank</p>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/bridge.js"></script>
+</body>
+</html>
