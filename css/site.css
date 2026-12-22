@@ -151,7 +151,6 @@ body.fog .feature .facts dd{font-family:var(--serif);font-size:1.15rem;line-heig
 /* Pictures with a novel: one wide plate, or a pair of pages side by side. Linked images open at full size. */
 .plate{margin:6px 0 0;display:flex;flex-direction:column;gap:8px}
 .plate img{display:block;width:100%;height:auto;border:1px solid var(--rule)}
-.plates{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:40rem}
 
 /* A slot that still needs the author's own text. Remove the element once filled. */
 .todo{padding:16px 18px;border:1px dashed currentColor;font:400 13px/1.55 var(--mono);text-indent:0!important}
